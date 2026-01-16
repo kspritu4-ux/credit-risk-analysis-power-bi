@@ -2,17 +2,29 @@
 
 ## 📑 Table of Contents
 [📌Project Overview](#-project-overview)
+
 [❓Business Questions](#-business-questions)
+
 [🗂Dataset Overview](#-dataset-overview)
+
 [✅Key Takeaways](#-key-takeawayas)
+
 [📈Loan Grade & Default Risk Analysis](#-loan-grade--default-risk-analysis)
+
 [👥Employment & Home Ownership Analysis](#-employment--home-ownership-analysis)
+
 [💳Loan Intent & Loan-to-Income Analysis](#-loan-intent--loan-to-income-analysis)
+
 [⏳Credit History & Default Trends](#-credit-history--default-trends)
+
 [⚠️Risk Score Analysis](#-risk-score-analysis)
+
 [🔮What-If Analysis (Interest Rate Simulation)](#-what-if-analysis-interest-rate-simulation)
+
 [📊Dashboard Overview](#-dashboard-overview)
+
 [🛠Tools & Skills Used](#-tools-skills-used)
+
 [🎯Project Outcome](#-project-outcome)
 
 ## 📌Project Overview
@@ -133,6 +145,9 @@ Above 15–20%, simulated defaults approach zero.
 Demonstrates how interest-rate filtering impacts portfolio exposure.
 
 ## 📊Dashboard Overview
+<img width="1885" height="1125" alt="image" src="https://github.com/user-attachments/assets/2f87736c-2f29-494d-a13b-5afe809fe2e0" />
+
+<img width="1885" height="1125" alt="image" src="https://github.com/user-attachments/assets/e43b19fc-a552-4627-a115-36eaa1831958" />
 
 The interactive Power BI dashboard highlights:
 
